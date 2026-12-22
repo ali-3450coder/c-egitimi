@@ -1,0 +1,79 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "file:C_ANASAYFA",
+      "color": {
+        "a": 1,
+        "rgb": 15249988
+      }
+    },
+    {
+      "query": "path:modules/M0",
+      "color": {
+        "a": 1,
+        "rgb": 6333530
+      }
+    },
+    {
+      "query": "path:modules/M10 OR path:modules/M11 OR path:modules/M12",
+      "color": {
+        "a": 1,
+        "rgb": 5814783
+      }
+    },
+    {
+      "query": "path:modules/M13 OR path:modules/M14 OR path:modules/M15",
+      "color": {
+        "a": 1,
+        "rgb": 4442573
+      }
+    },
+    {
+      "query": "path:modules/M16",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "path:modules/M17 OR path:modules/M18",
+      "color": {
+        "a": 1,
+        "rgb": 14193760
+      }
+    },
+    {
+      "query": "path:modules/M19 OR path:modules/M20 OR path:modules/M-C23",
+      "color": {
+        "a": 1,
+        "rgb": 10724351
+      }
+    },
+    {
+      "query": "path:code OR path:solutions",
+      "color": {
+        "a": 1,
+        "rgb": 9868950
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 1,
+  "close": false
+}

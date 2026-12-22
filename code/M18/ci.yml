@@ -1,0 +1,36 @@
+# ci.yml — GitHub Actions workflow: run the SAME gate as `make ci`, on every push.
+#
+# [DOĞRULANMADI — bulutta çalışır] This runs on GitHub's servers, not locally
+# (no `act`, no cloud runner here), so it is a correct artifact, not an executed
+# one. The crucial point of M18: the workflow just calls `make ci` — the CI
+# server runs the identical local pipeline. A matrix builds with both gcc and
+# clang. Place this at .github/workflows/ci.yml in a real repo.
+
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        cc: [gcc, clang]           # build the matrix under both compilers
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install toolchain
+        run: sudo apt-get update && sudo apt-get install -y ${{ matrix.cc }} valgrind
+
+      - name: Run the local CI gate
+        working-directory: code/M18
+        run: make ci CC=${{ matrix.cc }}      # verify -> test -> asan -> analyze
+
+      - name: Coverage
+        if: matrix.cc == 'gcc'
+        working-directory: code/M18
+        run: make coverage

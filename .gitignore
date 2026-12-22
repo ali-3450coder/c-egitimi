@@ -1,0 +1,38 @@
+# Derleme ciktilari
+build/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.d
+*.exe
+*.out
+*.elf
+*.bin
+*.gcno
+*.gcda
+*.gcov
+core
+core.*
+vgcore.*
+*.s
+# .S buyuk-harf uzantisi assembly KAYNAK dosyasidir (gadget.S gibi); ignore etme.
+# Windows/WSL case-insensitive dosya sisteminde *.s bunu da yakalayabilir.
+!*.S
+/tmp/
+
+# Obsidian yerel durum dosyalari
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# Editor ve isletim sistemi dosyalari
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
