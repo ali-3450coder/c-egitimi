@@ -1,49 +1,59 @@
 <p align="center">
-  <img src="assets/hero-3d.svg" alt="C Sistem ve Güvenlik Programlama Eğitimi — 3D Bellek ve Çekirdek Mimarisi" width="100%" />
+  <img src="assets/hero-3d.svg" alt="C Programlama Eğitimi — Sıfırdan İleri Seviyeye 3D Bellek ve Derleyici Mimarisi" width="100%" />
 </p>
 
 <p align="center">
-  <strong>Sıfırdan Senior Systems / Security Engineer Seviyesine — Gerçek Derleyici ve Çalışma-Zamanı Çıktılı C17 Eğitimi</strong>
+  <a href="C_ANASAYFA.md"><strong>🏠 Ana Sayfa</strong></a> &nbsp;•&nbsp;
+  <a href="KULLANIM.md"><strong>⚙️ Kurulum</strong></a> &nbsp;•&nbsp;
+  <a href="modules/M00.md"><strong>🚀 İlk Ders (M00)</strong></a> &nbsp;•&nbsp;
+  <a href="DEGERLENDIRME_VE_CAPSTONE.md"><strong>🏆 Capstone &amp; Rubrik</strong></a> &nbsp;•&nbsp;
+  <a href="glossary.md"><strong>📖 Sözlük</strong></a> &nbsp;•&nbsp;
+  <a href="CHANGELOG.md"><strong>📜 Sürüm</strong></a>
 </p>
 
 <p align="center">
-  <a href="C_ANASAYFA.md"><strong>🏠 Ana Sayfa</strong></a> ·
-  <a href="KULLANIM.md"><strong>⚙️ Kurulum & Kullanım</strong></a> ·
-  <a href="DEGERLENDIRME_VE_CAPSTONE.md"><strong>🎯 Değerlendirme & Capstone</strong></a> ·
-  <a href="modules/M00.md"><strong>🚀 İlk Ders (M00)</strong></a> ·
-  <a href="glossary.md"><strong>📖 Sözlük</strong></a> ·
-  <a href="CHANGELOG.md"><strong>📜 Sürüm Geçmişi</strong></a>
+  <img src="assets/terminal-demo.svg" alt="C17 Derleme, Statik Analiz ve Sanitizer Doğrulama Terminali" width="100%" />
 </p>
+
+## Tier İlerleme Haritası (`M00` → `M20` + `M-C23`)
+
+| Tier | Modüller | İlerleme | Ana Konular |
+|---|---|---|---|
+| **0–1 · Temel** | `M00`–`M04` | `██░░░░░░░░` | İkili sistem, toolchain, tipler, operatörler, fonksiyon & stack |
+| **2 · Bellek Omurgası** | `M05`–`M08` | `████░░░░░░` | **Pointer**, array/string, dinamik bellek (`malloc`/`free`), struct/union |
+| **3–4 · Sistem & Yapılar** | `M09`–`M12` | `██████░░░░` | Dosya I/O, preprocessor, veri yapıları, sıralama/arama/string algoritmaları |
+| **5 · POSIX & Ağ** | `M13`–`M15` | `████████░░` | Process/syscall, thread/atomics, TCP/UDP & `epoll` sunucu |
+| **6–7 · Güvenlik & Kalite** | `M16.1`–`M18` | `█████████░` | Bellek güvenliği, const-time kripto, statik RE, `gdb`/`valgrind`/fuzz, CI |
+| **8 · Capstone & Kariyer** | `M19.1`–`M20`, `M-C23` | `██████████` | 4 gerçek proje, modern C23 sentezi, kariyer yol haritası |
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-## Hızlı Bakış
+## 4 Gerçek Capstone Projesi
 
-| Metrik | Değer |
-|---|---|
-| **İçerik** | **44 modül** (`M00`–`M20`, `M16.5`, `M16.6`, `M-C23`) · **387 `.c` + 49 `.h`** · **14 `.sh`** · **1 `.S`** |
-| **Doğrulanan Ortam** | Linux / WSL2 Ubuntu 24.04 x86-64 · `gcc` 13.3.0 · `clang` 18.1.3 · `glibc` 2.39 |
-| **Kalite Araçları** | `ASan/UBSan` · `valgrind` 3.22.0 · `gdb` 15.1 · `objdump`/`readelf` 2.42 · `-Werror -Wpedantic` |
-| **Klasörler** | [`modules/`](modules/) · [`code/`](code/) · [`solutions/`](solutions/) · `Makefile` |
-| **Lisans** | Kod: [MIT](LICENSE) · Ders Metinleri: [CC BY-SA 4.0](LICENSE-CONTENT.md) · **© 2026 ali-3450coder** |
+<table>
+  <tr>
+    <td width="25%" valign="top"><h4><code>M19.1</code> memkit</h4><p>Özel <code>arena</code>, <code>pool</code> ve canary korumalı bellek ayırıcılar.</p></td>
+    <td width="25%" valign="top"><h4><code>M19.2</code> heap-defense</h4><p>Allocator saldırı yüzeyleri ve savunma katmanları (yerel/etik).</p></td>
+    <td width="25%" valign="top"><h4><code>M19.3a/b</code> msh</h4><p>Pipeline, sinyal ve job-control destekli POSIX minishell.</p></td>
+    <td width="25%" valign="top"><h4><code>M19.4</code> ehttp</h4><p>Non-blocking <code>epoll</code> tabanlı sertleştirilmiş HTTP/1.1 sunucusu.</p></td>
+  </tr>
+</table>
 
-## Nasıl Başlanır?
+> **Değerlendirme:** Tüm `G0`–`G6` aşama kapıları, 100 puanlık rubrik ve 10 cevaplı mülakat sorusu → [DEGERLENDIRME_VE_CAPSTONE.md](DEGERLENDIRME_VE_CAPSTONE.md)
 
-1. [KULLANIM.md](KULLANIM.md) üzerinden Linux/WSL2 araç zincirini kur ve doğrula.
-2. Obsidian kullanıyorsan bu klasörü kasa olarak açıp [C_ANASAYFA.md](C_ANASAYFA.md) dosyasından başla.
-3. İlk ders: [modules/M00.md](modules/M00.md). Modülleri numara sırasıyla oku, `code/M__/` örneklerini derleyip çalıştır, ardından `solutions/M__/` çözümleriyle karşılaştır.
-4. Aşama kapıları (`G0`–`G6`), 100 puanlık capstone rubriği ve mülakat soruları için [DEGERLENDIRME_VE_CAPSTONE.md](DEGERLENDIRME_VE_CAPSTONE.md) dosyasına başvur.
+## Hızlı Başlangıç
+
+1. [KULLANIM.md](KULLANIM.md) üzerinden Linux/WSL2 araç zincirini kur (`gcc` 13.3.0 · `clang` 18.1.3 · `gdb` 15.1 · `valgrind` 3.22.0 · `glibc` 2.39).
+2. Obsidian kullanıyorsan klasörü kasa olarak açıp [C_ANASAYFA.md](C_ANASAYFA.md) dosyasından başla.
+3. İlk ders: [modules/M00.md](modules/M00.md) · `code/M__/` örneklerini çalıştır · `solutions/M__/` ile karşılaştır.
 
 ```bash
 make verify SRC=code/M02/integer_promotion.c
 make verify SRC=code/M02/integer_promotion.c CC=clang
 ```
 
-> Çalıştırılamayan donanım/araç iddiaları açıkça `DOĞRULANMADI` etiketiyle belirtilir. Kod yorumları Türkçe (saf ASCII) veya İngilizce teknik yorumlardır; standart `printf` çıktıları ve tanımlayıcılar korunmuştur.
-
-<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
-
-## Müfredat Bağımlılık Grafiği
+<details>
+<summary><strong>🧭 Müfredat Bağımlılık Grafiğini Göster (Mermaid)</strong></summary>
 
 ```mermaid
 graph TD
@@ -66,29 +76,28 @@ graph TD
     M09 --> M13["M13 POSIX/Syscall"]
     M13 --> M14["M14 Eşzamanlılık"]
     M13 --> M15["M15 Ağ"]
-    M07 --> M16["M16 Memory Corruption"]
+    M07 --> M16["M16 Bellek Güvenliği"]
     M06 --> M16
     M04 --> M16
-    M16 --> M165["M16.5 Crypto/Const-Time"]
-    M16 --> M166["M16.6 Malware/RE"]
+    M16 --> M165["M16.5 Kripto/Const-Time"]
+    M16 --> M166["M16.6 Defansif RE"]
     M14 --> M17["M17 Debug/Profiling"]
     M01 --> M18["M18 Build/Test/CI"]
     M12 --> M19["M19 Capstone"]
     M16 --> M19
     M15 --> M19
     M19 --> M20["M20 Kariyer"]
-    M02 --> MC23["M-C23 Modern C Sentezi"]
+    M02 --> MC23["M-C23 Modern C23"]
 ```
 
-> **Kritik düğüm:** **M05 (Pointer)** → M06/M07/M08/M11/M16'nın zorunlu ön koşuludur. Bellek katmanı (`M05`–`M08`) müfredatın belkemiğidir.
+> **Kritik düğüm:** **M05 (Pointer)** → `M06`/`M07`/`M08`/`M11`/`M16`'nın zorunlu ön koşuludur. Çalıştırılamayan donanım/araç iddiaları açıkça `DOĞRULANMADI` etiketlidir.
+
+</details>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-## Etik Not ve Lisans
+## Etik Not, Lisans ve İletişim
 
-`code/exploit-lab/` altındaki tüm güvenlik örnekleri **yalnızca savunma eğitimi** için yerel, kontrollü ve zararsız olarak tasarlanmıştır; yalnızca kendi tampon ve fonksiyonlarını hedefler. Detaylar için [KULLANIM.md](KULLANIM.md#8-güvenlik-exploit-lab--etik-çerçeve).
+`code/exploit-lab/` altındaki örnekler **yalnızca savunma eğitimi** için yerel, kontrollü ve zararsız olarak tasarlanmıştır ([KULLANIM.md](KULLANIM.md#8-güvenlik-exploit-lab--etik-çerçeve)).
 
-Telif hakkı © 2026 **ali-3450coder**.
-
-- Kaynak kodları (`code/`, `solutions/`), `Makefile` ve yardımcı betikler: **MIT Lisansı** ([LICENSE](LICENSE)).
-- Ders metinleri ve dokümantasyon: **CC BY-SA 4.0** ([LICENSE-CONTENT.md](LICENSE-CONTENT.md)).
+Telif hakkı © 2026 **ali-3450coder** · Kod (`code/`, `solutions/`, `Makefile`, betikler): [MIT](LICENSE) · Ders metinleri: [CC BY-SA 4.0](LICENSE-CONTENT.md) · [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · Soru ve katkılar için **GitHub Issues / Discussions**.

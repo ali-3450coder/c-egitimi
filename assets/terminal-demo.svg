@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="100%" role="img" aria-label="C Programlama derleme ve sanitizer doğrulama terminali">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1014"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <clipPath id="termClip"><rect width="1200" height="264" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#termClip)">
+    <rect width="1200" height="264" fill="url(#termBg)"/>
+    <!-- Window bar -->
+    <rect width="1200" height="40" fill="#111B24"/>
+    <circle cx="28" cy="20" r="6" fill="#EF4444" fill-opacity="0.9"/>
+    <circle cx="48" cy="20" r="6" fill="#F59E0B" fill-opacity="0.9"/>
+    <circle cx="68" cy="20" r="6" fill="#10B981" fill-opacity="0.9"/>
+    <text x="600" y="24.5" text-anchor="middle" fill="#94A3B8" font-size="12.5" font-weight="600" font-family="ui-monospace,Consolas,monospace">c-egitimi  —  gcc 13.3 · clang 18.1 · ASan/UBSan · valgrind</text>
+
+    <!-- Terminal lines with staggered smooth fade-in loop -->
+    <g font-family="ui-monospace,Consolas,monospace" font-size="14.5">
+      <g opacity="1">
+        <text x="36" y="76" fill="#34D399" font-weight="700">$</text>
+        <text x="56" y="76" fill="#E2E8F0">make verify SRC=code/M02/integer_promotion.c</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0;0;1;1;1;0.9" keyTimes="0;0.10;0.18;0.85;0.95;1" dur="6.5s" repeatCount="indefinite"/>
+        <text x="36" y="108" fill="#94A3B8">[compile]</text>
+        <text x="134" y="108" fill="#7DD3FC">gcc -std=c17 -Wall -Wextra -Werror -Wpedantic -Wshadow -Wconversion</text>
+        <text x="720" y="108" fill="#10B981" font-weight="700">✓ PASS (0 uyarı)</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0;0;1;1;1;0.9" keyTimes="0;0.24;0.32;0.85;0.95;1" dur="6.5s" repeatCount="indefinite"/>
+        <text x="36" y="140" fill="#94A3B8">[analyze]</text>
+        <text x="134" y="140" fill="#7DD3FC">gcc -fanalyzer -fsyntax-only</text>
+        <text x="720" y="140" fill="#10B981" font-weight="700">✓ CLEAN</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0;0;1;1;1;0.9" keyTimes="0;0.38;0.46;0.85;0.95;1" dur="6.5s" repeatCount="indefinite"/>
+        <text x="36" y="172" fill="#94A3B8">[runtime]</text>
+        <text x="134" y="172" fill="#7DD3FC">ASan + UBSan + valgrind --leak-check=full</text>
+        <text x="720" y="172" fill="#34D399" font-weight="700">✓ 0 bytes leaked</text>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0;0;1;1;1;0.9" keyTimes="0;0.52;0.60;0.85;0.95;1" dur="6.5s" repeatCount="indefinite"/>
+        <text x="36" y="204" fill="#94A3B8">[capstone]</text>
+        <text x="134" y="204" fill="#FDE68A">memkit · heap-defense · msh (minishell) · ehttp (epoll HTTP)</text>
+        <text x="720" y="204" fill="#F59E0B" font-weight="700">★ 4/4 HAZIR</text>
+      </g>
+      <text x="36" y="238" fill="#34D399" font-weight="700">$</text>
+      <text x="56" y="238" fill="#CBD5E1">_</text>
+      <rect x="56" y="224" width="9" height="17" fill="#34D399">
+        <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="262.5" rx="17.5" fill="none" stroke="#10B981" stroke-opacity="0.28" stroke-width="1.5"/>
+  </g>
+</svg>
